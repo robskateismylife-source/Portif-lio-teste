@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robson Silva Cruz | Portfólio Profissional</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #020617;
+      color: #e2e8f0;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: radial-gradient(circle at top, #1e3a8a, #020617);
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #38bdf8;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 25px;
+      border-radius: 30px;
+      background: #2563eb;
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover { background: #1d4ed8; }
+
+    .contact-links a {
+      display: inline-block;
+      margin: 10px 10px 0 0;
+      padding: 10px 18px;
+      border-radius: 25px;
+      text-decoration: none;
+      color: white;
+      font-size: 0.9rem;
+    }
+
+    .whatsapp { background: #25D366; }
+    .linkedin { background: #0A66C2; }
+
+    .contact-links i {
+      margin-right: 8px;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #38bdf8;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #0f172a;
+      padding: 25px;
+      border-radius: 20px;
+      transition: 0.3s;
+      border: 1px solid #1e293b;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    .skills span {
+      display: inline-block;
+      margin: 6px;
+      padding: 8px 14px;
+      background: #1e40af;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+
+    .timeline {
+      border-left: 2px solid #38bdf8;
+      padding-left: 20px;
+    }
+
+    .timeline div {
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #020617;
+      font-size: 0.9rem;
+      border-top: 1px solid #1e293b;
+    }
+
+    a { color: #38bdf8; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Robson Silva Cruz</h1>
+    <p>Especialista em Monitoramento, Logística e Gerenciamento de Risco com mais de 10 anos de experiência protegendo operações e otimizando resultados.</p>
+    <a href="#contato" class="btn">Fale comigo</a>
+  </header>
+
+  <section>
+    <h2>Sobre Mim</h2>
+    <div class="card">
+      <p>Profissional altamente experiente no monitoramento e rastreamento de veículos de carga, com atuação estratégica no gerenciamento de risco. Forte capacidade analítica, tomada de decisão rápida e foco em segurança operacional e eficiência logística.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Habilidades</h2>
+    <div class="card skills">
+      <span>Gerenciamento de Risco</span>
+      <span>Rastreamento</span>
+      <span>Logística</span>
+      <span>Análise de Dados</span>
+      <span>Monitoramento 24h</span>
+      <span>Tomada de Decisão</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experiência</h2>
+    <div class="timeline">
+      <div>
+        <h3>Monitoramento de Transporte</h3>
+        <p>Atuação com rastreamento e segurança de cargas, reduzindo riscos e garantindo eficiência operacional.</p>
+      </div>
+      <div>
+        <h3>Gerenciamento de Risco</h3>
+        <p>Análise de ocorrências, prevenção de perdas e suporte estratégico às operações logísticas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Diferenciais</h2>
+    <div class="grid">
+      <div class="card">✔ Mais de 10 anos de experiência</div>
+      <div class="card">✔ Alta confiabilidade operacional</div>
+      <div class="card">✔ Foco em resultados</div>
+      <div class="card">✔ Perfil analítico e estratégico</div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <div class="card">
+      <p>Email: robsonsilvacruz@hotmail.com</p>
+      <div class="contact-links">
+        <a href="https://wa.me/5511963577241?text=Olá%20Robson,%20vim%20pelo%20seu%20portfólio!" target="_blank" class="whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="https://www.linkedin.com/in/robson-silva-cruz-3284b43b4" target="_blank" class="linkedin">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Robson Silva Cruz | Portfólio Profissional</p>
+  </footer>
+
+</body>
+</html>
